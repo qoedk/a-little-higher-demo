@@ -1,6 +1,6 @@
 # A Little Higher · The World Inside
 
-[**Play the opening in your browser**](https://qoedk.github.io/a-little-higher-demo/) · [Free flight](https://qoedk.github.io/a-little-higher-demo/?flight)
+[**Play the opening in your browser**](https://qoedk.github.io/a-little-higher-demo/) · [Watch the 40-second preview](https://qoedk.github.io/a-little-higher-demo/preview/) · [Free flight](https://qoedk.github.io/a-little-higher-demo/?flight)
 
 Choose **Begin** and follow a gold star into the whale. Walk between the houses towards the answering light. Your first friend is curled up in an ivory shoot.
 
