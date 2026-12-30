@@ -1,29 +1,39 @@
 # A Little Higher · The World Inside
 
-[**Play the demo in your browser**](https://qoedk.github.io/a-little-higher-demo/)
+[**Play the opening in your browser**](https://qoedk.github.io/a-little-higher-demo/) · [Free flight](https://qoedk.github.io/a-little-higher-demo/?flight)
 
-Follow the lantern through the ivory arch and fly towards the light at the top of the inn. Try turning back to see the valley at night.
+Choose **Begin** and follow a gold star into the whale. Walk between the houses towards the answering light. Your first friend is curled up in an ivory shoot.
 
 ## Mac and PC
 
-Click the game once, then hold **W** to walk. Hold **Space** to rise, release the movement keys to hover and hold **Q** to land.
-
 | Action | Controls |
 | --- | --- |
-| Move | W A S D |
-| Look around | Drag, scroll with two fingers or use the arrow keys |
-| Fly up | Hold Space or E |
+| Walk or fly | W A S D |
+| Look | Drag, scroll with two fingers or use the arrow keys |
+| Call with the lantern | F |
+| Rise once you have light | Hold Space or E |
 | Descend and land | Hold Q |
 | Move faster | Hold Shift |
 | Switch camera | C |
-| Call with the lantern | F |
-| Day and night | N |
 | Sound | M |
 | Pause and help | H or Escape |
 | Return to the hill | R |
 
-## Touch screens
+On a phone, use the left circle to move and drag the scene to look. Tap ✧ to call. Hold ↑ to rise and ↓ to land. Landscape gives the widest view.
 
-Turn the device sideways. Use the left circle to move and drag the scene to look around. Hold ↑ to rise and ↓ to land. Tap the star to call, the camera to change views or pause for controls and reset.
+<details>
+<summary>A hint for the first flight</summary>
 
-The demo requires a WebGL 2 browser. The game and sound are bundled in the page.
+Call from the ground near the curl. When the light reaches the lantern, hold rise. Let go beside the seed and call back in the air. The current waits for you. If you land early, call from the ground again.
+
+After the duet you can steer and glide. Skim a star cluster to refill, or call on foot for another lift.
+
+</details>
+
+## Come back any time
+
+The opening and first rescue save in this browser when local storage is available. **Continue** resumes at the hill or the village. Choose **Replay opening** to try again without losing your saved rescue. You can skip the opening with Escape.
+
+Day and night turn by themselves in the story. **Free flight** gives you unlimited lift and hover, with **N** to switch the light.
+
+Use a recent browser with WebGL 2 and hardware acceleration. No account or installation needed.
