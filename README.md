@@ -2,6 +2,8 @@
 
 [**Play in your browser**](https://qoedk.github.io/a-little-higher-demo/) · [Watch the opening](https://qoedk.github.io/a-little-higher-demo/preview/) · [Free flight](https://qoedk.github.io/a-little-higher-demo/?flight)
 
+**Trying the next version:** [play it here](https://qoedk.github.io/a-little-higher-demo/next/). It has thumb controls that appear where you touch, larger controls on tablets, a Flip sides option, shorter long puzzles and a home-screen icon. It shares its save with the version above.
+
 Guide one star through the teeth of a sleeping whale. A little voice in the village answers your lantern. Over the ridge a mill stands still in the wind. Somewhere far above you, a light has been left on at the Tower Inn.
 
 All six chapters are playable. Allow roughly two hours for a first journey, or come back a chapter at a time. Your pace and the paths you explore will make a difference. A recent browser with WebGL 2 and hardware acceleration is required. No account or installation needed.
